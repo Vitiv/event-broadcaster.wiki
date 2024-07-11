@@ -49,6 +49,6 @@ A portion of DAO's revenue will be used for this purpose.
 
 See also:
 - [Business model](https://github.com/Vitiv/event-broadcaster/wiki/Business-Model)
-- [Tokenomics]()
-- [ICRC72 Standard]()
-- [ICRC72 Reference Implementations]()
+- [Tokenomics](https://github.com/Vitiv/event-broadcaster/wiki/Tokenomics-Specification)
+- [ICRC72 Standard](https://github.com/icdevs/ICEventsWG/blob/main/draft_proposals_current/icrc72draft.md)
+- [ICRC72 Reference Implementations](https://github.com/icdevs/ICEventsWG/tree/main/implementations)
