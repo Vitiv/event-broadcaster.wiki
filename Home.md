@@ -48,7 +48,7 @@ A portion of DAO's revenue is divided between DAO's funds, such as the Reward Fu
 A portion of DAO's revenue will be used for this purpose.
 
 See also:
-- [Business model]()
+- [Business model](https://github.com/Vitiv/event-broadcaster/wiki/Business-Model)
 - [Tokenomics]()
 - [ICRC72 Standard]()
 - [ICRC72 Reference Implementations]()
