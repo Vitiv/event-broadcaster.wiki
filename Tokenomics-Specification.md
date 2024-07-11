@@ -10,10 +10,14 @@
 ### Reward mechanism for messages sent through Event Hub:
  - Cashback reward for publishers:
  * Equal to the amount of subscriber rewards
- - Cashback reward for subscribers for replies to notifications received via subscription:
- * Reaction: 0.005 $FOCUS
- * Review: 0.01 $FOCUS
- * Event registration: 0.02 $FOCUS
+ - Cashback reward to subscribers for replies to notifications received via subscription sets by Publisher and cannot be less than:
+ * Reaction: 1 ¢FOCUS
+ * Review: 10 ¢FOCUS
+ * Event registration: 20 ¢FOCUS
+
+100 ¢FOCUS = 1 $FOCUS
+
+Recommended Review Rate - 1 $FOCUS
 
 ###  Voting mechanism:
 A reward is paid for participating in voting;
