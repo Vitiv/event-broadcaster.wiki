@@ -2,7 +2,8 @@
 
 ## Attention DAO Summary
 
-In Attention DAO, the central focus is on attention. Everything must either directly support attention or support something that enhances attention.
+Attention DAO - a new stage of evolution in the world of content promotion and discovery.
+Imagine a platform where your attention is truly valued. Where you get rewarded for viewing content that interests you. Where creators are directly connected to their audience. Welcome to Attention DAO!
 
 ## Attention!
 
