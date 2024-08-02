@@ -26,6 +26,9 @@
 Recommended Review Rate - 1 $FOCUS
 
 ###  Voting mechanism:
+
+![MacBook Air - 19 (1)](https://github.com/user-attachments/assets/b9f0bb32-7e6e-4119-a4f9-0d0603ddee35)
+
 A reward is paid for participating in voting;
 The size of the reward is determined as the product of the base reward (at the start - 0.5% per month) by the number of votes in which a given token holder participated, divided by all manual votes that ended in a given month.
 Example: deposit amount - 100 $FOCUS; basic reward - 5 tokens per month; completed voting for the month - 7; token holder participated in 6 votes, monthly reward 5 * 6 / 7 = 4.28 $FOCUS
