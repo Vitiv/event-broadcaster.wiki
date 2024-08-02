@@ -47,7 +47,7 @@ Join the attention revolution today
 
 At Attention DAO, we're redefining the concept of "spam". Imagine being offered real money just for paying attention to a proposal. You can accept it or decline. This isn't spam - it's an opportunity to earn while respecting your time and choices.
 
-#### Market Entry:
+#### Go-to-Market Strategy:
 
 Our market entry strategy focuses on two key segments:
 - Online schools: We offer an effective solution for attracting and retaining students.
