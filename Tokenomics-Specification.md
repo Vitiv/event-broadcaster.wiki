@@ -1,6 +1,9 @@
 # Tokenomics Specification:
 
 ##  1. Emission and distribution of tokens:
+
+![MacBook Air - 16 (1)](https://github.com/user-attachments/assets/09ba6568-3c51-49b9-be97-5272834ebb34)
+
  - Initial number of tokens issued: 10,000,000 $FOCUS
  - before payment, $FOCUS tokens are placed in a special DAO account
  - based on the results of voting by token holders, additional emissions and burning of tokens may occur.
