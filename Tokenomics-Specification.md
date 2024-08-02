@@ -11,6 +11,9 @@
  The distribution of tokens takes place in the form of cashback rewards for active participants and rewards for voting.
 
 ### Reward mechanism for messages sent through Event Hub:
+
+![MacBook Air - 18](https://github.com/user-attachments/assets/ce4c43ff-80d2-45fa-8477-48cca45bcbdc)
+
  - Cashback reward for publishers:
  * Equal to the amount of subscriber rewards
  - Cashback reward to subscribers for replies to notifications received via subscription sets by Publisher and cannot be less than:
