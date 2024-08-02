@@ -2,8 +2,11 @@
 
 ## Attention DAO Summary
 
-Attention DAO - a new stage of evolution in the world of content promotion and discovery.
+**Attention DAO - a new stage of evolution in the world of content promotion and discovery.**
+
 Imagine a platform where your attention is truly valued. Where you get rewarded for viewing content that interests you. Where creators are directly connected to their audience. Welcome to Attention DAO!
+
+![MacBook Air - 15 (1)](https://github.com/user-attachments/assets/21dab452-602f-4288-869c-01e2672ac44b)
 
 ## Attention!
 
