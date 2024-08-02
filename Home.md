@@ -6,7 +6,7 @@
 
 Imagine a platform where your attention is truly valued. Where you get rewarded for viewing content that interests you. Where creators are directly connected to their audience. Welcome to Attention DAO!
 
-![MacBook Air - 15 (1)](https://github.com/user-attachments/assets/21dab452-602f-4288-869c-01e2672ac44b)
+![MacBook Air - 17](https://github.com/user-attachments/assets/62fb9ac0-98de-4e63-a20e-9dfe6c255d97)
 
 ## Key features:
 
@@ -22,7 +22,7 @@ Imagine a platform where your attention is truly valued. Where you get rewarded 
 3. Focus tokens are distributed among all participants.
 4. Part of the funds goes to ecosystem development and grants.
 
-![MacBook Air - 16 (1)](https://github.com/user-attachments/assets/a84ce345-426e-4601-81cd-a32dde3a65b0)
+![MacBook Air - 15 (1)](https://github.com/user-attachments/assets/21dab452-602f-4288-869c-01e2672ac44b)
 
 ## Benefits:
 
