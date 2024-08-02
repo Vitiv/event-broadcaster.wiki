@@ -1,7 +1,6 @@
 # Welcome to the Attention DAO wiki!
 
-## 
-![Exclude (1)](https://github.com/user-attachments/assets/a2c6a252-a12a-4186-9a97-bbf89deb83cc) Attention DAO Summary
+##![Exclude (5)](https://github.com/user-attachments/assets/cbbf5ee5-1187-4089-82d0-95ca45af514e) Attention DAO  Summary
 
 **Attention DAO - a new stage of evolution in the world of content promotion and discovery.**
 
