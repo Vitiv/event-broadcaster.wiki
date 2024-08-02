@@ -8,16 +8,12 @@ Imagine a platform where your attention is truly valued. Where you get rewarded 
 
 ![MacBook Air - 15 (1)](https://github.com/user-attachments/assets/21dab452-602f-4288-869c-01e2672ac44b)
 
-## Attention!
+## Key features:
 
-**Publishers:** I want to publish content so that I get attention and new customers.
-
-**Subscribers:** I want to subscribe to things that interest me to stay relevant and evolve (and become part of the success).
-
-**Publisher's profit:** We propose a next step in attention economics: sharing ad budgets with loyal customers.  
-_DAO could be an investor for projects that do not have an advertising budget._
-
-**Subscriber's profit:** Subscribers get a free package to start, then earn activity rewards and pay for service with a portion of the rewards. 
+- Attention monetization: Earn Focus tokens for viewing content
+- Freedom of choice: Decide for yourself what to spend your attention on
+- Quality content: Creators are motivated to make the best product
+- Transparency: Clear link between attention and reward
 
 ### Competitive Advantage:
 
