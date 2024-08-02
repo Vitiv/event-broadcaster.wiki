@@ -15,11 +15,14 @@ Imagine a platform where your attention is truly valued. Where you get rewarded 
 - Quality content: Creators are motivated to make the best product
 - Transparency: Clear link between attention and reward
 
-### Competitive Advantage:
+### How it works:
 
-- Publishers will share their promotion budget with customers and also receive DAO tokens. We think this is a very rational way to spend advertising dollars.
-- Subscribers will earn rewards for activities such as registration, feedback, etc.
-- 50% of DAO revenue is shared between customers. So the subscriber will pay about 10% of his rewards for DAO service.
+1. Publishers post content and advertising budget.
+2. Subscribers receive rewards for engagement.
+3. Focus tokens are distributed among all participants.
+4. Part of the funds goes to ecosystem development and grants.
+
+![MacBook Air - 16 (1)](https://github.com/user-attachments/assets/a84ce345-426e-4601-81cd-a32dde3a65b0)
 
 ### Spam Prevention:
 
