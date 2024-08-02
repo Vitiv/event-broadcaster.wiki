@@ -1,6 +1,6 @@
 # Welcome to the ![Exclude (1)](https://github.com/user-attachments/assets/fd0a1301-2794-40cc-a27b-84b1da0c35fb) Attention DAO wiki!
 
-## Attention DAO  Summary
+# Attention DAO  Summary
 
 **Attention DAO - a new stage of evolution in the world of content promotion and discovery.**
 
@@ -50,29 +50,29 @@ At Attention DAO, we're redefining the concept of "spam". Imagine being offered 
 ### Market Entry:
 
 Our market entry strategy focuses on two key segments:
-• Online schools: We offer an effective solution for attracting and retaining students.
-• Startups: Our platform is ideal for young companies seeking their target audience.
+- Online schools: We offer an effective solution for attracting and retaining students.
+- Startups: Our platform is ideal for young companies seeking their target audience.
 We are developing integrations that will allow these segments to maximize the potential of Attention DAO.
 
 ###  System Architecture:
 
 Our technical infrastructure includes:
-• A broadcaster canister for reliable data processing
-• A Telegram web application for convenient user access
-• API integration for expanded functionality and third-party service connections
+- A broadcaster canister for reliable data processing
+- A Telegram web application for convenient user access
+- API integration for expanded functionality and third-party service connections
 
  ### Payments and Rewards:
 
 We ensure flexibility in financial operations:
-• Cryptocurrency support: ICP, USDT, TON
-• Internal currency: $FOCUS token
-• Buyback mechanism to maintain ecosystem stability
+- Cryptocurrency support: ICP, USDT, TON
+- Internal currency: $FOCUS token
+- Buyback mechanism to maintain ecosystem stability
 
 ### Monthly Redemptions:
 
 To ensure sustainable development and fair resource distribution:
-• Part of the DAO's income is distributed among various funds
-• The Reward Fund is used for monthly token buybacks, supporting their value
+- Part of the DAO's income is distributed among various funds
+- The Reward Fund is used for monthly token buybacks, supporting their value
 
 See also:
 - [White Paper](https://github.com/Vitiv/event-broadcaster/wiki/White-paper)
