@@ -15,7 +15,7 @@ Imagine a platform where your attention is truly valued. Where you get rewarded 
 - Quality content: Creators are motivated to make the best product
 - Transparency: Clear link between attention and reward
 
-### How it works:
+## How it works:
 
 1. Publishers post content and advertising budget.
 2. Subscribers receive rewards for engagement.
@@ -23,6 +23,15 @@ Imagine a platform where your attention is truly valued. Where you get rewarded 
 4. Part of the funds goes to ecosystem development and grants.
 
 ![MacBook Air - 16 (1)](https://github.com/user-attachments/assets/a84ce345-426e-4601-81cd-a32dde3a65b0)
+
+## Benefits:
+
+- **For subscribers:** Rewards for attention, access to premium content
+- **For publishers:** Direct connection with target audience, effective promotion
+- **For everyone:** Participation in DAO governance, investment opportunities
+
+Attention DAO is the future where attention is valued, content is high-quality, and the relationship between creators and audience is mutually beneficial.
+Join the attention revolution today
 
 ### Spam Prevention:
 
