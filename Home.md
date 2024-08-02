@@ -53,6 +53,9 @@ Our market entry strategy focuses on two key segments:
 - Online schools: We offer an effective solution for attracting and retaining students.
 - Startups: Our platform is ideal for young companies seeking their target audience.
 We are developing integrations that will allow these segments to maximize the potential of Attention DAO.
+#### Grants
+
+The Attention DAO Grant Fund supports promising projects. Through a transparent selection process involving the community, the Grant Fund not only issues grants aimed at developing Attention DAO, but also contributes to overall social development
 
 ####  System Architecture:
 
