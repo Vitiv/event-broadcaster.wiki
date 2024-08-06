@@ -25,16 +25,16 @@ The DAO is managed through a proposal system. Any holder of a certain number of 
 
 ### DAO Management
 
-Types of offers:
-1. General statements (no automatic actions)
+#### Types of proposals:
+1. General statements (without automatic actions)
 2. Updating canisters
 3. Changing the DAO configuration
 4. Transfer of tokens
 5. Burning tokens
-6. Payment of rewards (automatic actions)
+6. Payment of rewards (with automatic actions)
 
-Voting and voting rewards:
-- $<name> token holders can participate in voting
+#### Voting and voting rewards:
+- $FOCUS token holders can participate in voting
 - Participation in voting is rewarded with additional tokens
 - The strength of the vote depends on the number of tokens and the staking period (to be implemented later)
 - A mechanism for delegation of votes is provided (will be implemented later)
@@ -46,11 +46,15 @@ Voting and voting rewards:
 3. Decentralized management
 4. Integration with the Internet Computer ecosystem
 
+More details: [Business Model](https://github.com/Vitiv/event-broadcaster/wiki/Business-Model)
+
 ### Tokenomics:
 - Initial issue: 10,000,000 $<name>
 - Distribution through cashback rewards and voting rewards
 - Staking mechanisms (planned)
 - Transparent DAO income distribution system
+
+More details: [Tokenomics](https://github.com/Vitiv/event-broadcaster/wiki/Tokenomics-Specification)
 
 ### Benefits of DAO
 
@@ -60,7 +64,7 @@ Voting and voting rewards:
 
 Attention DAO strives to create a sustainable event sharing ecosystem, driven by the community and based on the principles of decentralization and transparency.
 
-Next Pages:
+Links:
 
-* Business Model
-* Tokenomics
+* [Business Model](https://github.com/Vitiv/event-broadcaster/wiki/Business-Model)
+* [Tokenomics](https://github.com/Vitiv/event-broadcaster/wiki/Tokenomics-Specification)
