@@ -2,7 +2,7 @@
 
 ## About Event Hub
 
-Event Hub is a platform for sending and receiving event-driven messages.
+**Attention DAO** handles _Event Hub_ - a platform for sending and receiving event-driven messages.
 The application is open source and runs as a collection of canister smart contracts on the Internet Computer blockchain.
 Event Hub implements the pub-sub pattern for events and distributes messages to subscribers according to namespaces and filters.
 
@@ -59,3 +59,8 @@ Voting and voting rewards:
 3. Integration with Internet Computer provides a reliable and scalable infrastructure
 
 Attention DAO strives to create a sustainable event sharing ecosystem, driven by the community and based on the principles of decentralization and transparency.
+
+Next Pages:
+
+* Business Model
+* Tokenomics
