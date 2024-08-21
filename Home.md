@@ -1,4 +1,4 @@
-# Welcome to the ![Exclude (1)](https://github.com/user-attachments/assets/fd0a1301-2794-40cc-a27b-84b1da0c35fb) Attention DAO wiki!
+# Welcome to the ![Exclude (1)](https://github.com/user-attachments/assets/fd0a1301-2794-40cc-a27b-84b1da0c35fb) Attention DAO!
 
 ## Attention DAO  Summary
 
