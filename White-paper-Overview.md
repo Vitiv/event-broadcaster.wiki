@@ -1,4 +1,4 @@
-# Attention DAO White paper
+# Attention DAO White Paper Overview
 
 ## About Event Hub
 
