@@ -1,4 +1,4 @@
-# Welcome to the ![Exclude (1)](https://github.com/user-attachments/assets/fd0a1301-2794-40cc-a27b-84b1da0c35fb) Attention DAO!
+# ![Exclude (1)](https://github.com/user-attachments/assets/fd0a1301-2794-40cc-a27b-84b1da0c35fb) Attention DAO & Event Hub White Paper
 
 ## Attention DAO  Summary
 
